@@ -858,28 +858,6 @@
     "featured": false
   },
   {
-    "id": "1866146411904756649_lid",
-    "formattedAddress": "531 Dennis Dr, Round Rock, TX 78664",
-    "addressLine1": "531 Dennis Dr",
-    "price": 525000,
-    "bedrooms": 4,
-    "bathrooms": 3,
-    "squareFootage": null,
-    "lotSize": null,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/1dada8d252e074cfae4f8b7cd703fbed906bf449_img_0_ca091/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/531-Dennis-Dr-Round-Rock-TX-78664/1866146411904756649_lid/",
-    "sortOrder": 40,
-    "featured": false
-  },
-  {
     "id": "766046637486274153_lid",
     "formattedAddress": "3742 Hermann St, Round Rock, TX 78681",
     "addressLine1": "3742 Hermann St",
@@ -898,6 +876,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/550db7971b4a2da27e9d6e1cadca372f7d36a7a8_img_0_65daf/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/3742-Hermann-St-Round-Rock-TX-78681/766046637486274153_lid/",
+    "sortOrder": 40,
+    "featured": false
+  },
+  {
+    "id": "1866146411904756649_lid",
+    "formattedAddress": "531 Dennis Dr, Round Rock, TX 78664",
+    "addressLine1": "531 Dennis Dr",
+    "price": 525000,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "squareFootage": null,
+    "lotSize": null,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/1dada8d252e074cfae4f8b7cd703fbed906bf449_img_0_ca091/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/531-Dennis-Dr-Round-Rock-TX-78664/1866146411904756649_lid/",
     "sortOrder": 41,
     "featured": false
   },
@@ -1276,28 +1276,6 @@
     "featured": false
   },
   {
-    "id": "733352999672308497_lid",
-    "formattedAddress": "2716 Santa Cruz St, Round Rock, TX 78665",
-    "addressLine1": "2716 Santa Cruz St",
-    "price": 455000,
-    "bedrooms": 4,
-    "bathrooms": 2,
-    "squareFootage": 2311,
-    "lotSize": 6534,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/4e0b2c1e8a504402c32d8e7f30a04995579c4ccc_img_0_21b1a/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/2716-Santa-Cruz-St-Round-Rock-TX-78665/733352999672308497_lid/",
-    "sortOrder": 59,
-    "featured": false
-  },
-  {
     "id": "192521846959239745_lid",
     "formattedAddress": "150 N Arabian Ave, Liberty Hill, TX 78642",
     "addressLine1": "150 N Arabian Ave",
@@ -1316,6 +1294,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/d988ffa3ba1d7202ab5a02aacdfb723e7e650ea4d6634d63051f716da9fff090/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/150-N-Arabian-Ave-Liberty-Hill-TX-78642/192521846959239745_lid/",
+    "sortOrder": 59,
+    "featured": false
+  },
+  {
+    "id": "733352999672308497_lid",
+    "formattedAddress": "2716 Santa Cruz St, Round Rock, TX 78665",
+    "addressLine1": "2716 Santa Cruz St",
+    "price": 455000,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "squareFootage": 2311,
+    "lotSize": 6534,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/4e0b2c1e8a504402c32d8e7f30a04995579c4ccc_img_0_21b1a/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/2716-Santa-Cruz-St-Round-Rock-TX-78665/733352999672308497_lid/",
     "sortOrder": 60,
     "featured": false
   },
@@ -1694,28 +1694,6 @@
     "featured": false
   },
   {
-    "id": "1563011180226786297_lid",
-    "formattedAddress": "8108 Purple Aster Pass, Lago Vista, TX 78645",
-    "addressLine1": "8108 Purple Aster Pass",
-    "price": 399000,
-    "bedrooms": 4,
-    "bathrooms": 4,
-    "squareFootage": 2395,
-    "lotSize": 5662,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/0f3114b3da42b4307418ea977cc8684a84014966_img_0_806ab/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/8108-Purple-Aster-Pass-Lago-Vista-TX-78645/1563011180226786297_lid/",
-    "sortOrder": 78,
-    "featured": false
-  },
-  {
     "id": "1699670388718925041_lid",
     "formattedAddress": "2304 Sycamore Trail, Round Rock, TX 78664",
     "addressLine1": "2304 Sycamore Trail",
@@ -1734,6 +1712,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/947a043c2cc2b5d6ccf68343a44b4bba70c9280d_img_0_b6f97/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/2304-Sycamore-Trail-Round-Rock-TX-78664/1699670388718925041_lid/",
+    "sortOrder": 78,
+    "featured": false
+  },
+  {
+    "id": "1563011180226786297_lid",
+    "formattedAddress": "8108 Purple Aster Pass, Lago Vista, TX 78645",
+    "addressLine1": "8108 Purple Aster Pass",
+    "price": 399000,
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "squareFootage": 2395,
+    "lotSize": 5662,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/0f3114b3da42b4307418ea977cc8684a84014966_img_0_806ab/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/8108-Purple-Aster-Pass-Lago-Vista-TX-78645/1563011180226786297_lid/",
     "sortOrder": 79,
     "featured": false
   },
@@ -1760,28 +1760,6 @@
     "featured": false
   },
   {
-    "id": "1252372679917887297_lid",
-    "formattedAddress": "308 N 3rd St, Jarrell, TX 76537",
-    "addressLine1": "308 N 3rd St",
-    "price": 395000,
-    "bedrooms": 4,
-    "bathrooms": 2,
-    "squareFootage": 1899,
-    "lotSize": 10454,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/6e09883d27858ae5cbf8f30185ec1c45c4a43301_img_0_df347/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/308-N-3rd-St-Jarrell-TX-76537/1252372679917887297_lid/",
-    "sortOrder": 81,
-    "featured": false
-  },
-  {
     "id": "229673967802168033_lid",
     "formattedAddress": "505 Silver Trail, Round Rock, TX 78664",
     "addressLine1": "505 Silver Trail",
@@ -1800,6 +1778,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/0f7e2b31d6f0f319faeed1534af2e7ece55cfc24_img_0_c7da5/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/505-Silver-Trail-Round-Rock-TX-78664/229673967802168033_lid/",
+    "sortOrder": 81,
+    "featured": false
+  },
+  {
+    "id": "1252372679917887297_lid",
+    "formattedAddress": "308 N 3rd St, Jarrell, TX 76537",
+    "addressLine1": "308 N 3rd St",
+    "price": 395000,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "squareFootage": 1899,
+    "lotSize": 10454,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/6e09883d27858ae5cbf8f30185ec1c45c4a43301_img_0_df347/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/308-N-3rd-St-Jarrell-TX-76537/1252372679917887297_lid/",
     "sortOrder": 82,
     "featured": false
   },
@@ -1848,28 +1848,6 @@
     "featured": false
   },
   {
-    "id": "1360407367989050889_lid",
-    "formattedAddress": "1115 Sussex Pl, Round Rock, TX 78665",
-    "addressLine1": "1115 Sussex Pl",
-    "price": 389000,
-    "bedrooms": 3,
-    "bathrooms": 2,
-    "squareFootage": 1742,
-    "lotSize": 8712,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/2ecc5bb916f3ed450f8c1f81bb658f9e12b50a1b_img_0_f80ef/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/1115-Sussex-Pl-Round-Rock-TX-78665/1360407367989050889_lid/",
-    "sortOrder": 85,
-    "featured": false
-  },
-  {
     "id": "1039822592950941121_lid",
     "formattedAddress": "301 Pheasant Cove, Hutto, TX 78634",
     "addressLine1": "301 Pheasant Cove",
@@ -1888,6 +1866,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/83114b54dbad9928898c990e2245ba8e4cfa8ef1_img_0_16efc/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/301-Pheasant-Cove-Hutto-TX-78634/1039822592950941121_lid/",
+    "sortOrder": 85,
+    "featured": false
+  },
+  {
+    "id": "1360407367989050889_lid",
+    "formattedAddress": "1115 Sussex Pl, Round Rock, TX 78665",
+    "addressLine1": "1115 Sussex Pl",
+    "price": 389000,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "squareFootage": 1742,
+    "lotSize": 8712,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/2ecc5bb916f3ed450f8c1f81bb658f9e12b50a1b_img_0_f80ef/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/1115-Sussex-Pl-Round-Rock-TX-78665/1360407367989050889_lid/",
     "sortOrder": 86,
     "featured": false
   },
@@ -2178,14 +2178,14 @@
     "featured": false
   },
   {
-    "id": "538280235459038313_lid",
-    "formattedAddress": "406 N Blue Ridge Pkwy, Cedar Park, TX 78613",
-    "addressLine1": "406 N Blue Ridge Pkwy",
+    "id": "2171815681597982033_lid",
+    "formattedAddress": "1706 Hidden Springs Path, Round Rock, TX 78665",
+    "addressLine1": "1706 Hidden Springs Path",
     "price": 350000,
     "bedrooms": 3,
     "bathrooms": 2,
-    "squareFootage": 1967,
-    "lotSize": 8712,
+    "squareFootage": 1859,
+    "lotSize": 5662,
     "propertyType": "single_family",
     "status": "Sold",
     "listingAgent": {
@@ -2194,8 +2194,8 @@
       "email": null,
       "website": null
     },
-    "primaryPhoto": "https://www.compass.com/m/3be64ed91c53ac61575bbbc65537d91e710ff9ac_img_0_d1971/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/406-N-Blue-Ridge-Pkwy-Cedar-Park-TX-78613/538280235459038313_lid/",
+    "primaryPhoto": "https://www.compass.com/m/2230b43dbe1005a5399a92f6995c0f311ed3dbc67fc41a27f6f65160681b2d87/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/1706-Hidden-Springs-Path-Round-Rock-TX-78665/2171815681597982033_lid/",
     "sortOrder": 100,
     "featured": false
   },
@@ -2222,14 +2222,14 @@
     "featured": false
   },
   {
-    "id": "2171815681597982033_lid",
-    "formattedAddress": "1706 Hidden Springs Path, Round Rock, TX 78665",
-    "addressLine1": "1706 Hidden Springs Path",
+    "id": "538280235459038313_lid",
+    "formattedAddress": "406 N Blue Ridge Pkwy, Cedar Park, TX 78613",
+    "addressLine1": "406 N Blue Ridge Pkwy",
     "price": 350000,
     "bedrooms": 3,
     "bathrooms": 2,
-    "squareFootage": 1859,
-    "lotSize": 5662,
+    "squareFootage": 1967,
+    "lotSize": 8712,
     "propertyType": "single_family",
     "status": "Sold",
     "listingAgent": {
@@ -2238,8 +2238,8 @@
       "email": null,
       "website": null
     },
-    "primaryPhoto": "https://www.compass.com/m/2230b43dbe1005a5399a92f6995c0f311ed3dbc67fc41a27f6f65160681b2d87/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/1706-Hidden-Springs-Path-Round-Rock-TX-78665/2171815681597982033_lid/",
+    "primaryPhoto": "https://www.compass.com/m/3be64ed91c53ac61575bbbc65537d91e710ff9ac_img_0_d1971/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/406-N-Blue-Ridge-Pkwy-Cedar-Park-TX-78613/538280235459038313_lid/",
     "sortOrder": 102,
     "featured": false
   },
@@ -2728,14 +2728,14 @@
     "featured": false
   },
   {
-    "id": "46303413289423489_lid",
-    "formattedAddress": "1603 Main St, Cedar Park, TX 78613",
-    "addressLine1": "1603 Main St",
-    "price": 315000,
-    "bedrooms": 4,
+    "id": "506341947431025161_lid",
+    "formattedAddress": "4205 Fairmeadow Dr, Round Rock, TX 78665",
+    "addressLine1": "4205 Fairmeadow Dr",
+    "price": 316000,
+    "bedrooms": 3,
     "bathrooms": 2,
-    "squareFootage": 2325,
-    "lotSize": 7840,
+    "squareFootage": 2331,
+    "lotSize": 8276,
     "propertyType": "single_family",
     "status": "Sold",
     "listingAgent": {
@@ -2744,8 +2744,8 @@
       "email": null,
       "website": null
     },
-    "primaryPhoto": "https://www.compass.com/m/2a4bf1163755d116132515d9907c610fb9d975b1_img_0_2e311/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/1603-Main-St-Cedar-Park-TX-78613/46303413289423489_lid/",
+    "primaryPhoto": "https://www.compass.com/m/685764ca831e0487c361208ea486275481570582_img_0_e44f6/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/4205-Fairmeadow-Dr-Round-Rock-TX-78665/506341947431025161_lid/",
     "sortOrder": 125,
     "featured": false
   },
@@ -2772,6 +2772,28 @@
     "featured": false
   },
   {
+    "id": "46303413289423489_lid",
+    "formattedAddress": "1603 Main St, Cedar Park, TX 78613",
+    "addressLine1": "1603 Main St",
+    "price": 315000,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "squareFootage": 2325,
+    "lotSize": 7840,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/2a4bf1163755d116132515d9907c610fb9d975b1_img_0_2e311/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/1603-Main-St-Cedar-Park-TX-78613/46303413289423489_lid/",
+    "sortOrder": 127,
+    "featured": false
+  },
+  {
     "id": "1094365858051423049_lid",
     "formattedAddress": "233 Moonstone Dr, Jarrell, TX 76537",
     "addressLine1": "233 Moonstone Dr",
@@ -2790,7 +2812,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/e4906d87d4111e0e6b5d034e2fb09cc90c2439177d737fa47c07d24a7f83b129/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/233-Moonstone-Dr-Jarrell-TX-76537/1094365858051423049_lid/",
-    "sortOrder": 127,
+    "sortOrder": 128,
     "featured": false
   },
   {
@@ -2812,7 +2834,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/fd27880d84c4c0b613f424e5b0c06e3c454a830b_img_0_d5dc7/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/527-High-Tech-Dr-Unit-15A-Georgetown-TX-78626/756316971524986945_lid/",
-    "sortOrder": 128,
+    "sortOrder": 129,
     "featured": false
   },
   {
@@ -2834,7 +2856,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/e590b65492ab9b4031e129355a6a9685b32bf079e172e679d3267ec1ddaba4a5/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/106-Paul-Azinger-Dr-Round-Rock-TX-78664/223073565778491697_lid/",
-    "sortOrder": 129,
+    "sortOrder": 130,
     "featured": false
   },
   {
@@ -2856,7 +2878,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/d80635cfe9a838f232f667a8dfd965c7fe09ae21_img_0_69e1a/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/105-Milestone-Rd-Liberty-Hill-TX-78642/304236761487936065_lid/",
-    "sortOrder": 130,
+    "sortOrder": 131,
     "featured": false
   },
   {
@@ -2878,7 +2900,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/b875372db7826ad7dac7eb63f0c91b7051794023_img_0_19d10/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/309-Lily-Pond-Trl-San-Marcos-TX-78666/845106654645864265_lid/",
-    "sortOrder": 131,
+    "sortOrder": 132,
     "featured": false
   },
   {
@@ -2900,7 +2922,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/f0b04a8ad5544dc8ed3d402090e097c6dec9783a6bf01879e12acc90d826e34d/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1721-Elaina-Loop-Leander-TX-78641/430258329198338313_lid/",
-    "sortOrder": 132,
+    "sortOrder": 133,
     "featured": false
   },
   {
@@ -2922,7 +2944,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/b8d7486daec4b126e48c8dc612c2f48143b83fe8_img_0_37e19/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/118-Butterfly-Garden-Dr-Kyle-TX-78640/1935615686470782537_lid/",
-    "sortOrder": 133,
+    "sortOrder": 134,
     "featured": false
   },
   {
@@ -2944,7 +2966,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/3a038837e57e5e96931abbf3c11419753092b7c6_img_0_1ec87/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/10606-Justify-Ln-Buda-TX-78610/1981459676664641953_lid/",
-    "sortOrder": 134,
+    "sortOrder": 135,
     "featured": false
   },
   {
@@ -2966,7 +2988,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/94f5485db4219fbfaea30db4c4b3119d2e32d039_img_0_3b173/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/236-Easley-Rd-Smithville-TX-78957/709314474808294129_lid/",
-    "sortOrder": 135,
+    "sortOrder": 136,
     "featured": false
   },
   {
@@ -2988,7 +3010,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/1d8ae2ba15c24aa16cebd7cb2ebc317909d6279c898251eb4dcd0014ca270e8a/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/536-White-Steppe-Way-Unit-253-Georgetown-TX-78626/1294222370932392137_lid/",
-    "sortOrder": 136,
+    "sortOrder": 137,
     "featured": false
   },
   {
@@ -3010,7 +3032,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/f8d5cb8fffd5765c42dac555d5446ace4e89a98e_img_0_8d83e/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/2905-Spring-Cres-Austin-TX-78723/23752194536825617_lid/",
-    "sortOrder": 137,
+    "sortOrder": 138,
     "featured": false
   },
   {
@@ -3032,7 +3054,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/5f8dab160ec372923aab49d503ec8e4b5bb07509_img_0_804e8/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/137-Bluestem-Dr-Elgin-TX-78621/1639303855237182945_lid/",
-    "sortOrder": 138,
+    "sortOrder": 139,
     "featured": false
   },
   {
@@ -3054,7 +3076,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/a4009aef6e6ae8a9e958abbed132691bcde26c2a7fdec747f8439d457a38fd23/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/18429-Shallow-Pool-Dr-Pflugerville-TX-78660/29636615370543441_lid/",
-    "sortOrder": 139,
+    "sortOrder": 140,
     "featured": false
   },
   {
@@ -3076,7 +3098,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/fabb2cb03bb4da349d1ef39c6cc97b4169a72a1f_img_0_a8ce0/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/15206-Hebbe-Ln-Pflugerville-TX-78660/29636564309074129_lid/",
-    "sortOrder": 140,
+    "sortOrder": 141,
     "featured": false
   },
   {
@@ -3098,7 +3120,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/e4d6e6557fb081e10a3bf860f78baf6a7fc62758_img_0_f114b/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1700-Horseshoe-Cir-Round-Rock-TX-78681/23760857536178593_lid/",
-    "sortOrder": 141,
+    "sortOrder": 142,
     "featured": false
   },
   {
@@ -3120,7 +3142,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/01f023879fcf821b63a96e64e2d90a8fc812548d_img_0_f8b48/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/10502-Walnut-Bend-Dr-Austin-TX-78753/118893726398483393_lid/",
-    "sortOrder": 142,
+    "sortOrder": 143,
     "featured": false
   },
   {
@@ -3142,7 +3164,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/8f6096077ca86953cd0f3f9f3e3501076af90b1f051bd4117257af1c233ce46f/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/18605-Jana-Patrice-Dr-Pflugerville-TX-78660/25514425708535937_lid/",
-    "sortOrder": 143,
+    "sortOrder": 144,
     "featured": false
   },
   {
@@ -3164,7 +3186,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/4fecd0d3dde38f4d49b83bd0631e8760097bb18c_img_0_96136/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/116-Calgary-Ln-San-Marcos-TX-78666/804944530801383329_lid/",
-    "sortOrder": 144,
+    "sortOrder": 145,
     "featured": false
   },
   {
@@ -3186,7 +3208,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/a9a0009def15cc714c5f4453f04168b18a46ac85_img_0_0827f/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/166-Wonderful-Life-Way-Jarrell-TX-76537/831801906160902417_lid/",
-    "sortOrder": 145,
+    "sortOrder": 146,
     "featured": false
   },
   {
@@ -3208,7 +3230,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/76aa690b2ccd715ba930b4c85e454127a58bd499_img_0_d2924/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/241-Bedford-Falls-Ln-Jarrell-TX-76537/1491467867519396617_lid/",
-    "sortOrder": 146,
+    "sortOrder": 147,
     "featured": false
   },
   {
@@ -3230,7 +3252,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/0d428638ff20f924225fb16938f726c984a6c349_img_0_3f96e/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1806-Vine-St-Georgetown-TX-78626/25522855252883393_lid/",
-    "sortOrder": 147,
+    "sortOrder": 148,
     "featured": false
   },
   {
@@ -3252,7 +3274,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/5cedcd1515c2e9188835641c49dae8bdff98be1c_img_0_df390/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/Undisclosed-Address-Jarrell-TX-76537/1501543186695938473_lid/",
-    "sortOrder": 148,
+    "sortOrder": 149,
     "featured": false
   },
   {
@@ -3274,7 +3296,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/c5b266ff908bd2a79d68b94d1c93db03ca77006e_img_0_931af/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/19008-Romano-Dr-Elgin-TX-78621/1592780436159214065_lid/",
-    "sortOrder": 149,
+    "sortOrder": 150,
     "featured": false
   },
   {
@@ -3296,7 +3318,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/83dc5bbf1c9b900204a95e8633494752e5ec9a68_img_0_3a554/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1462-David-Curry-Dr-Round-Rock-TX-78664/650172325619357521_lid/",
-    "sortOrder": 150,
+    "sortOrder": 151,
     "featured": false
   },
   {
@@ -3318,7 +3340,29 @@
     },
     "primaryPhoto": "https://www.compass.com/m/ab68aaf6efbd2fe4ce7b34096fc3f03aba017175_img_0_4f600/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/19218-Lockwood-Rd-Manor-TX-78653/229787351205878001_lid/",
-    "sortOrder": 151,
+    "sortOrder": 152,
+    "featured": false
+  },
+  {
+    "id": "796176885537315305_lid",
+    "formattedAddress": "114 Easy St, Hutto, TX 78634",
+    "addressLine1": "114 Easy St",
+    "price": 249990,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "squareFootage": 1264,
+    "lotSize": 7405,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/5db781dfc4859bd4210e0fcfb9f380c6b83745092e6bedf223758713c3fc4311/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/114-Easy-St-Hutto-TX-78634/796176885537315305_lid/",
+    "sortOrder": 153,
     "featured": false
   },
   {
@@ -3340,7 +3384,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/5f6484d1aa77d6c51c23ccc538a669e4280e3067_img_0_22749/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1107-Pike-Path-Round-Rock-TX-78665/55030673446052609_lid/",
-    "sortOrder": 152,
+    "sortOrder": 154,
     "featured": false
   },
   {
@@ -3362,7 +3406,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/f1974ad2ecd3a6cec6d571fb3b33c05683f402da_img_0_0210d/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/803-W-28th-St-Unit-203-Austin-TX-78705/431788238727103945_lid/",
-    "sortOrder": 153,
+    "sortOrder": 155,
     "featured": false
   },
   {
@@ -3384,7 +3428,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/1c7907bad9a5e4882d898d691f0a2a316b62f577_img_0_8896e/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/104-Democracy-Ct-Liberty-Hill-TX-78642/168020083740837297_lid/",
-    "sortOrder": 154,
+    "sortOrder": 156,
     "featured": false
   },
   {
@@ -3406,7 +3450,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/ce2b38f6c0deca7aaf3f6e55bfe2511a6ce24967_img_0_d3a30/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/417-Independence-Ave-Liberty-Hill-TX-78642/370833903448668129_lid/",
-    "sortOrder": 155,
+    "sortOrder": 157,
     "featured": false
   },
   {
@@ -3428,29 +3472,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/cefb604afbd54c20788c2f89421e6231c12ed862_img_0_18bc3/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/803-Debus-Dr-Taylor-TX-76574/840680508929287937_lid/",
-    "sortOrder": 156,
-    "featured": false
-  },
-  {
-    "id": "25525813948550737_lid",
-    "formattedAddress": "2021 Bluebonnet Ln Unit 109, Austin, TX 78704",
-    "addressLine1": "2021 Bluebonnet Ln Unit 109",
-    "price": 225000,
-    "bedrooms": 2,
-    "bathrooms": 1,
-    "squareFootage": 909,
-    "lotSize": null,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/18bfee6e553bd9a31135bc34a0e6483488b571ec_img_0_f595b/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/2021-Bluebonnet-Ln-Unit-109-Austin-TX-78704/25525813948550737_lid/",
-    "sortOrder": 157,
+    "sortOrder": 158,
     "featured": false
   },
   {
@@ -3472,7 +3494,29 @@
     },
     "primaryPhoto": "https://www.compass.com/m/8231813df5dc656670a21880cf6cbb39af7f16ad_img_0_0806c/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/5460-Farm-To-Market-Road-973-Taylor-TX-76574/106542705420579921_lid/",
-    "sortOrder": 158,
+    "sortOrder": 159,
+    "featured": false
+  },
+  {
+    "id": "25525813948550737_lid",
+    "formattedAddress": "2021 Bluebonnet Ln Unit 109, Austin, TX 78704",
+    "addressLine1": "2021 Bluebonnet Ln Unit 109",
+    "price": 225000,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "squareFootage": 909,
+    "lotSize": null,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/18bfee6e553bd9a31135bc34a0e6483488b571ec_img_0_f595b/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/2021-Bluebonnet-Ln-Unit-109-Austin-TX-78704/25525813948550737_lid/",
+    "sortOrder": 160,
     "featured": false
   },
   {
@@ -3494,7 +3538,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/12222756b4e7a39dc563ad88589bba6aa3e2541fdffc974c38a0b41ac8faba9a/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/5914-Jacob-Glen-Austin-TX-78727/25519066294815105_lid/",
-    "sortOrder": 159,
+    "sortOrder": 161,
     "featured": false
   },
   {
@@ -3516,7 +3560,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/afe2123bfe9f2abdad4f38f01bd24013acf29658_img_0_33b19/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/206-Valley-Run-Trail-Elgin-TX-78621/236904129061034577_lid/",
-    "sortOrder": 160,
+    "sortOrder": 162,
     "featured": false
   },
   {
@@ -3538,7 +3582,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/8b666af191dbbaf27523b13a9ca7e82acbf631fa_img_0_07f6b/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1462-David-Curry-Dr-Round-Rock-TX-78664/25523235013527393_lid/",
-    "sortOrder": 161,
+    "sortOrder": 163,
     "featured": false
   },
   {
@@ -3560,7 +3604,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/39fa55258eee8fcf96b0d348ddc97f3fc8061ff3_img_0_a926b/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/706-Chestnut-Crossing-Cedar-Park-TX-78613/29636589072252657_lid/",
-    "sortOrder": 162,
+    "sortOrder": 164,
     "featured": false
   },
   {
@@ -3582,7 +3626,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/911ab7afa2bf59a7654b6299bd7f4f26cca6419d_img_0_5a3d1/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/129-Morning-Quail-Dr-Jarrell-TX-76537/1263718876418919721_lid/",
-    "sortOrder": 163,
+    "sortOrder": 165,
     "featured": false
   },
   {
@@ -3604,7 +3648,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/f55de1c3984a8375e4c4e4eb262e19421273be0f_img_0_81a26/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/10502-Walnut-Bend-Dr-Austin-TX-78753/623371120265341001_lid/",
-    "sortOrder": 164,
+    "sortOrder": 166,
     "featured": false
   },
   {
@@ -3626,7 +3670,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/f9a563e48d34aad9ce19167cf6c7293338ff969f_img_0_bfa2e/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/205-Settlers-Ridge-Bertram-TX-78605/152052173830622497_lid/",
-    "sortOrder": 165,
+    "sortOrder": 167,
     "featured": false
   },
   {
@@ -3648,7 +3692,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/6fe3ecd7eb90d329ca40e645cb791c0627f5a76a_img_0_6dfc4/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/10894-State-Park-Rd-Lockhart-TX-78644/1374853563018277841_lid/",
-    "sortOrder": 166,
+    "sortOrder": 168,
     "featured": false
   },
   {
@@ -3670,7 +3714,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/567d6b74fd50ba44d2869a82c9f6dbdda490c120_img_0_f202d/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/5000-Edenbourgh-Ln-Austin-TX-78754/320295405937783809_lid/",
-    "sortOrder": 167,
+    "sortOrder": 169,
     "featured": false
   },
   {
@@ -3692,7 +3736,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/d5521bd7b2cdc34e3c9d3585ac4f686a5fb055aa_img_0_bc31d/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/121-Jackson-St-Elgin-TX-78621/1998016991530741913_lid/",
-    "sortOrder": 168,
+    "sortOrder": 170,
     "featured": false
   },
   {
@@ -3714,29 +3758,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/f767a6fce5006ec8b976c64dea798dc17c14089b_img_0_8a4c5/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/206-Valley-Run-Trail-Elgin-TX-78621/25511212821372257_lid/",
-    "sortOrder": 169,
-    "featured": false
-  },
-  {
-    "id": "182999121362256465_lid",
-    "formattedAddress": "3008 Don Hill Ln, Taylor, TX 76574",
-    "addressLine1": "3008 Don Hill Ln",
-    "price": 179900,
-    "bedrooms": 3,
-    "bathrooms": 2,
-    "squareFootage": 1184,
-    "lotSize": 6098,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/ae8bc68b6b9d37688d33a8ec9883f8735d31e8f1_img_0_dd6e6/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/3008-Don-Hill-Ln-Taylor-TX-76574/182999121362256465_lid/",
-    "sortOrder": 170,
+    "sortOrder": 171,
     "featured": false
   },
   {
@@ -3758,7 +3780,29 @@
     },
     "primaryPhoto": "https://www.compass.com/m/ca30bc5341e2493b8e934bd9f8d04a43dc78fefb_img_0_16e34/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/801-Dew-Drop-Ln-Leander-TX-78641/168065317765919457_lid/",
-    "sortOrder": 171,
+    "sortOrder": 172,
+    "featured": false
+  },
+  {
+    "id": "182999121362256465_lid",
+    "formattedAddress": "3008 Don Hill Ln, Taylor, TX 76574",
+    "addressLine1": "3008 Don Hill Ln",
+    "price": 179900,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "squareFootage": 1184,
+    "lotSize": 6098,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/ae8bc68b6b9d37688d33a8ec9883f8735d31e8f1_img_0_dd6e6/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/3008-Don-Hill-Ln-Taylor-TX-76574/182999121362256465_lid/",
+    "sortOrder": 173,
     "featured": false
   },
   {
@@ -3780,7 +3824,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/101d27c8e2724edca47cbcbdfc3c3a4a18e5e1b8_img_0_628f9/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/4257-Cr-406-Taylor-Tx-76574-Taylor-TX-76574/131184909078343585_lid/",
-    "sortOrder": 172,
+    "sortOrder": 174,
     "featured": false
   },
   {
@@ -3802,7 +3846,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/ce547f64d5450f82ad75d26d395b7606c1f5265ddc992ee094e572fd4890a468/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/14305-Varrelman-St-Austin-TX-78725/25514907483067617_lid/",
-    "sortOrder": 173,
+    "sortOrder": 175,
     "featured": false
   },
   {
@@ -3824,7 +3868,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/894137f080a7c1822fbef035623ca46e510b20cf_img_0_2098c/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1310-W-Parmer-Ln-Unit-10C-Austin-TX-78727/25513512533074705_lid/",
-    "sortOrder": 174,
+    "sortOrder": 176,
     "featured": false
   },
   {
@@ -3846,7 +3890,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/46f97b278183677d865ea946cd7d39ae7db3cbfaf76e944185fb742403ee906a/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/901-County-Road-100-Unit-LOT-1-Georgetown-TX-78626/625747284119951489_lid/",
-    "sortOrder": 175,
+    "sortOrder": 177,
     "featured": false
   },
   {
@@ -3868,7 +3912,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/46f97b278183677d865ea946cd7d39ae7db3cbfaf76e944185fb742403ee906a/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/901-County-Road-100-Unit-LOT-1-Georgetown-TX-78626/625748236722354681_lid/",
-    "sortOrder": 176,
+    "sortOrder": 178,
     "featured": false
   },
   {
@@ -3890,7 +3934,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/311d518d4d34ca9ab74a5a5ac1eaa57d32dd0793_img_0_b54d6/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/Undisclosed-Address-Killeen-TX-76542/964477126965348961_lid/",
-    "sortOrder": 177,
+    "sortOrder": 179,
     "featured": false
   },
   {
@@ -3912,7 +3956,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/abf4485c0d8c1a8c8eaa294ff361b32d04c80bfe_img_0_ca559/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/206-S-Donohoe-St-Granger-TX-76530/1712509649138046689_lid/",
-    "sortOrder": 178,
+    "sortOrder": 180,
     "featured": false
   },
   {
@@ -3934,7 +3978,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/bca0c73eefb0a2b423827c9143d437bcc9f3e462_img_0_42718/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/100-Live-Oak-Dr-Bertram-TX-78605/23730587562979473_lid/",
-    "sortOrder": 179,
+    "sortOrder": 181,
     "featured": false
   },
   {
@@ -3956,7 +4000,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/91fc1c9ce78cfc4d7515987617aad1d00c7e6e22_img_0_a4bac/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/615-Farm-To-Market-1466-Coupland-TX-78615/608674737469852409_lid/",
-    "sortOrder": 180,
+    "sortOrder": 182,
     "featured": false
   },
   {
@@ -3978,7 +4022,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/92c04fa8e8c0b2d3f3f4ad9b1286182c738560c2_img_0_4c796/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/121-Jackson-St-Elgin-TX-78621/505027443967794849_lid/",
-    "sortOrder": 181,
+    "sortOrder": 183,
     "featured": false
   },
   {
@@ -4000,7 +4044,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/7ae8d5cb072c3c555e0b0887bdd9155684a2af1a_img_0_4317f/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/3809-Cr-384-Bartlett-Tx-76511-Bartlett-TX-76511/633325159757026377_lid/",
-    "sortOrder": 182,
+    "sortOrder": 184,
     "featured": false
   },
   {
@@ -4022,7 +4066,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/e318dbb69f7515726d497a81125fbfa38c4ad13d_img_0_97cc2/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1032-Private-Road-1339-Giddings-TX-78942/1179943602164144121_lid/",
-    "sortOrder": 183,
+    "sortOrder": 185,
     "featured": false
   },
   {
@@ -4044,7 +4088,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/5d77a06cf1198d79ebcbe489a944bcd5d7e719ba_img_0_5c2da/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1412-Opal-Rd-Killeen-TX-76543/452058532737736417_lid/",
-    "sortOrder": 184,
+    "sortOrder": 186,
     "featured": false
   },
   {
@@ -4066,7 +4110,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/82c3b3219b3e31d23eeb5afa44f01b4c51c50440_img_0_ae060/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/Lot-10-Sunview-Dr-Bertram-TX-78605/749488028065656225_lid/",
-    "sortOrder": 185,
+    "sortOrder": 187,
     "featured": false
   },
   {
@@ -4088,7 +4132,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/ac163022415210e5e71f343810df35b5c9b7f1dc89520515948ba8a743947496/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/Lot-46-Daniel-Dr-Bertram-TX-78605/662631933756786321_lid/",
-    "sortOrder": 186,
+    "sortOrder": 188,
     "featured": false
   }
 ]
