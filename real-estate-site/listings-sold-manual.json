@@ -880,28 +880,6 @@
     "featured": false
   },
   {
-    "id": "766046637486274153_lid",
-    "formattedAddress": "3742 Hermann St, Round Rock, TX 78681",
-    "addressLine1": "3742 Hermann St",
-    "price": 525000,
-    "bedrooms": 4,
-    "bathrooms": 4,
-    "squareFootage": 2620,
-    "lotSize": 7405,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/550db7971b4a2da27e9d6e1cadca372f7d36a7a8_img_0_65daf/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/3742-Hermann-St-Round-Rock-TX-78681/766046637486274153_lid/",
-    "sortOrder": 41,
-    "featured": false
-  },
-  {
     "id": "1866146411904756649_lid",
     "formattedAddress": "531 Dennis Dr, Round Rock, TX 78664",
     "addressLine1": "531 Dennis Dr",
@@ -920,6 +898,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/1dada8d252e074cfae4f8b7cd703fbed906bf449_img_0_ca091/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/531-Dennis-Dr-Round-Rock-TX-78664/1866146411904756649_lid/",
+    "sortOrder": 41,
+    "featured": false
+  },
+  {
+    "id": "766046637486274153_lid",
+    "formattedAddress": "3742 Hermann St, Round Rock, TX 78681",
+    "addressLine1": "3742 Hermann St",
+    "price": 525000,
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "squareFootage": 2620,
+    "lotSize": 7405,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/550db7971b4a2da27e9d6e1cadca372f7d36a7a8_img_0_65daf/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/3742-Hermann-St-Round-Rock-TX-78681/766046637486274153_lid/",
     "sortOrder": 42,
     "featured": false
   },
@@ -1034,14 +1034,14 @@
     "featured": false
   },
   {
-    "id": "1829315778580478561_lid",
+    "id": "1850820535382562449_lid",
     "formattedAddress": "2474 Santa Barbara Loop, Round Rock, TX 78665",
     "addressLine1": "2474 Santa Barbara Loop",
     "price": 499940,
     "bedrooms": 4,
     "bathrooms": 3,
-    "squareFootage": 3336,
-    "lotSize": 6534,
+    "squareFootage": null,
+    "lotSize": null,
     "propertyType": "single_family",
     "status": "Sold",
     "listingAgent": {
@@ -1050,8 +1050,8 @@
       "email": null,
       "website": null
     },
-    "primaryPhoto": "https://www.compass.com/m/38df7fbfa9307b34673d8e234b976314e17308c2_img_0_b4876/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/2474-Santa-Barbara-Loop-Round-Rock-TX-78665/1829315778580478561_lid/",
+    "primaryPhoto": "https://www.compass.com/m/8cf628975027ca99617877d0ed27885b898bfc59_img_0_035c3/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/2474-Santa-Barbara-Loop-Round-Rock-TX-78665/1850820535382562449_lid/",
     "sortOrder": 48,
     "featured": false
   },
@@ -1364,28 +1364,6 @@
     "featured": false
   },
   {
-    "id": "25514437922269537_lid",
-    "formattedAddress": "107 Goose Island Dr, Georgetown, TX 78633",
-    "addressLine1": "107 Goose Island Dr",
-    "price": 450000,
-    "bedrooms": 4,
-    "bathrooms": 2,
-    "squareFootage": 2598,
-    "lotSize": 8712,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/eac1c19e07c5c8ba82f19c0a391dddf5455d40a72e9ae611fbd946d3d22c4a8e/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/107-Goose-Island-Dr-Georgetown-TX-78633/25514437922269537_lid/",
-    "sortOrder": 63,
-    "featured": false
-  },
-  {
     "id": "2105235659952977033_lid",
     "formattedAddress": "1902 Walsh Dr, Round Rock, TX 78681",
     "addressLine1": "1902 Walsh Dr",
@@ -1404,6 +1382,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/f1640398e3be3924a2db82078aedc9cba294f5360b884baab0ea7c39f255487c/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1902-Walsh-Dr-Round-Rock-TX-78681/2105235659952977033_lid/",
+    "sortOrder": 63,
+    "featured": false
+  },
+  {
+    "id": "25514437922269537_lid",
+    "formattedAddress": "107 Goose Island Dr, Georgetown, TX 78633",
+    "addressLine1": "107 Goose Island Dr",
+    "price": 450000,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "squareFootage": 2598,
+    "lotSize": 8712,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/eac1c19e07c5c8ba82f19c0a391dddf5455d40a72e9ae611fbd946d3d22c4a8e/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/107-Goose-Island-Dr-Georgetown-TX-78633/25514437922269537_lid/",
     "sortOrder": 64,
     "featured": false
   },
@@ -2112,28 +2112,6 @@
     "featured": false
   },
   {
-    "id": "58662041124094225_lid",
-    "formattedAddress": "320 Bartlett Peak Dr, Georgetown, TX 78633",
-    "addressLine1": "320 Bartlett Peak Dr",
-    "price": 365000,
-    "bedrooms": 2,
-    "bathrooms": 2,
-    "squareFootage": 1712,
-    "lotSize": 6969,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/fd1377593858ba6a8c643fa68dbcaa0cd9c75d57_img_0_f1ec3/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/320-Bartlett-Peak-Dr-Georgetown-TX-78633/58662041124094225_lid/",
-    "sortOrder": 97,
-    "featured": false
-  },
-  {
     "id": "2018342908631655369_lid",
     "formattedAddress": "529 Peace Dr, Liberty Hill, TX 78642",
     "addressLine1": "529 Peace Dr",
@@ -2152,6 +2130,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/33fb10be4e3233dee78636f64892d1a3d71b64d151d5bbd6bf37c4bec839de75/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/529-Peace-Dr-Liberty-Hill-TX-78642/2018342908631655369_lid/",
+    "sortOrder": 97,
+    "featured": false
+  },
+  {
+    "id": "58662041124094225_lid",
+    "formattedAddress": "320 Bartlett Peak Dr, Georgetown, TX 78633",
+    "addressLine1": "320 Bartlett Peak Dr",
+    "price": 365000,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "squareFootage": 1712,
+    "lotSize": 6969,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/fd1377593858ba6a8c643fa68dbcaa0cd9c75d57_img_0_f1ec3/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/320-Bartlett-Peak-Dr-Georgetown-TX-78633/58662041124094225_lid/",
     "sortOrder": 98,
     "featured": false
   },
@@ -2178,14 +2178,14 @@
     "featured": false
   },
   {
-    "id": "538280235459038313_lid",
-    "formattedAddress": "406 N Blue Ridge Pkwy, Cedar Park, TX 78613",
-    "addressLine1": "406 N Blue Ridge Pkwy",
+    "id": "518118847289635857_lid",
+    "formattedAddress": "1107 Myrtle St, Austin, TX 78702",
+    "addressLine1": "1107 Myrtle St",
     "price": 350000,
     "bedrooms": 3,
-    "bathrooms": 2,
-    "squareFootage": 1967,
-    "lotSize": 8712,
+    "bathrooms": 1,
+    "squareFootage": 890,
+    "lotSize": 4791,
     "propertyType": "single_family",
     "status": "Sold",
     "listingAgent": {
@@ -2194,8 +2194,8 @@
       "email": null,
       "website": null
     },
-    "primaryPhoto": "https://www.compass.com/m/3be64ed91c53ac61575bbbc65537d91e710ff9ac_img_0_d1971/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/406-N-Blue-Ridge-Pkwy-Cedar-Park-TX-78613/538280235459038313_lid/",
+    "primaryPhoto": "https://www.compass.com/m/5a9ba452b21f6400cc6fa6e57243df6ad5cdf2f6_img_0_79b8f/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/1107-Myrtle-St-Austin-TX-78702/518118847289635857_lid/",
     "sortOrder": 100,
     "featured": false
   },
@@ -2222,28 +2222,6 @@
     "featured": false
   },
   {
-    "id": "518118847289635857_lid",
-    "formattedAddress": "1107 Myrtle St, Austin, TX 78702",
-    "addressLine1": "1107 Myrtle St",
-    "price": 350000,
-    "bedrooms": 3,
-    "bathrooms": 1,
-    "squareFootage": 890,
-    "lotSize": 4791,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/5a9ba452b21f6400cc6fa6e57243df6ad5cdf2f6_img_0_79b8f/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/1107-Myrtle-St-Austin-TX-78702/518118847289635857_lid/",
-    "sortOrder": 102,
-    "featured": false
-  },
-  {
     "id": "2171815681597982033_lid",
     "formattedAddress": "1706 Hidden Springs Path, Round Rock, TX 78665",
     "addressLine1": "1706 Hidden Springs Path",
@@ -2262,6 +2240,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/2230b43dbe1005a5399a92f6995c0f311ed3dbc67fc41a27f6f65160681b2d87/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1706-Hidden-Springs-Path-Round-Rock-TX-78665/2171815681597982033_lid/",
+    "sortOrder": 102,
+    "featured": false
+  },
+  {
+    "id": "538280235459038313_lid",
+    "formattedAddress": "406 N Blue Ridge Pkwy, Cedar Park, TX 78613",
+    "addressLine1": "406 N Blue Ridge Pkwy",
+    "price": 350000,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "squareFootage": 1967,
+    "lotSize": 8712,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/3be64ed91c53ac61575bbbc65537d91e710ff9ac_img_0_d1971/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/406-N-Blue-Ridge-Pkwy-Cedar-Park-TX-78613/538280235459038313_lid/",
     "sortOrder": 103,
     "featured": false
   },
@@ -2772,28 +2772,6 @@
     "featured": false
   },
   {
-    "id": "779623196570584169_lid",
-    "formattedAddress": "236 Easley Rd, Smithville, TX 78957",
-    "addressLine1": "236 Easley Rd",
-    "price": 315000,
-    "bedrooms": 4,
-    "bathrooms": 2,
-    "squareFootage": 2070,
-    "lotSize": 127630,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/3c65f5525eb6a42d403ca048bb728022878b3571_img_0_cce1d/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/236-Easley-Rd-Smithville-TX-78957/779623196570584169_lid/",
-    "sortOrder": 127,
-    "featured": false
-  },
-  {
     "id": "46303413289423489_lid",
     "formattedAddress": "1603 Main St, Cedar Park, TX 78613",
     "addressLine1": "1603 Main St",
@@ -2812,6 +2790,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/2a4bf1163755d116132515d9907c610fb9d975b1_img_0_2e311/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1603-Main-St-Cedar-Park-TX-78613/46303413289423489_lid/",
+    "sortOrder": 127,
+    "featured": false
+  },
+  {
+    "id": "779623196570584169_lid",
+    "formattedAddress": "236 Easley Rd, Smithville, TX 78957",
+    "addressLine1": "236 Easley Rd",
+    "price": 315000,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "squareFootage": 2070,
+    "lotSize": 127630,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/3c65f5525eb6a42d403ca048bb728022878b3571_img_0_cce1d/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/236-Easley-Rd-Smithville-TX-78957/779623196570584169_lid/",
     "sortOrder": 128,
     "featured": false
   },
@@ -2992,28 +2992,6 @@
     "featured": false
   },
   {
-    "id": "1294222370932392137_lid",
-    "formattedAddress": "536 White Steppe Way Unit 253, Georgetown, TX 78626",
-    "addressLine1": "536 White Steppe Way Unit 253",
-    "price": 285000,
-    "bedrooms": 3,
-    "bathrooms": 3,
-    "squareFootage": 1406,
-    "lotSize": null,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/1d8ae2ba15c24aa16cebd7cb2ebc317909d6279c898251eb4dcd0014ca270e8a/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/536-White-Steppe-Way-Unit-253-Georgetown-TX-78626/1294222370932392137_lid/",
-    "sortOrder": 137,
-    "featured": false
-  },
-  {
     "id": "709314474808294129_lid",
     "formattedAddress": "236 Easley Rd, Smithville, TX 78957",
     "addressLine1": "236 Easley Rd",
@@ -3032,6 +3010,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/94f5485db4219fbfaea30db4c4b3119d2e32d039_img_0_3b173/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/236-Easley-Rd-Smithville-TX-78957/709314474808294129_lid/",
+    "sortOrder": 137,
+    "featured": false
+  },
+  {
+    "id": "1294222370932392137_lid",
+    "formattedAddress": "536 White Steppe Way Unit 253, Georgetown, TX 78626",
+    "addressLine1": "536 White Steppe Way Unit 253",
+    "price": 285000,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "squareFootage": 1406,
+    "lotSize": null,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/1d8ae2ba15c24aa16cebd7cb2ebc317909d6279c898251eb4dcd0014ca270e8a/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/536-White-Steppe-Way-Unit-253-Georgetown-TX-78626/1294222370932392137_lid/",
     "sortOrder": 138,
     "featured": false
   },
@@ -3784,28 +3784,6 @@
     "featured": false
   },
   {
-    "id": "168065317765919457_lid",
-    "formattedAddress": "801 Dew Drop Ln, Leander, TX 78641",
-    "addressLine1": "801 Dew Drop Ln",
-    "price": 179900,
-    "bedrooms": 3,
-    "bathrooms": 1,
-    "squareFootage": 1239,
-    "lotSize": 14374,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/ca30bc5341e2493b8e934bd9f8d04a43dc78fefb_img_0_16e34/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/801-Dew-Drop-Ln-Leander-TX-78641/168065317765919457_lid/",
-    "sortOrder": 173,
-    "featured": false
-  },
-  {
     "id": "182999121362256465_lid",
     "formattedAddress": "3008 Don Hill Ln, Taylor, TX 76574",
     "addressLine1": "3008 Don Hill Ln",
@@ -3824,6 +3802,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/ae8bc68b6b9d37688d33a8ec9883f8735d31e8f1_img_0_dd6e6/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/3008-Don-Hill-Ln-Taylor-TX-76574/182999121362256465_lid/",
+    "sortOrder": 173,
+    "featured": false
+  },
+  {
+    "id": "168065317765919457_lid",
+    "formattedAddress": "801 Dew Drop Ln, Leander, TX 78641",
+    "addressLine1": "801 Dew Drop Ln",
+    "price": 179900,
+    "bedrooms": 3,
+    "bathrooms": 1,
+    "squareFootage": 1239,
+    "lotSize": 14374,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/ca30bc5341e2493b8e934bd9f8d04a43dc78fefb_img_0_16e34/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/801-Dew-Drop-Ln-Leander-TX-78641/168065317765919457_lid/",
     "sortOrder": 174,
     "featured": false
   },
