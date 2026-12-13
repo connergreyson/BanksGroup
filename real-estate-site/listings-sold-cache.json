@@ -1,13 +1,13 @@
 [
   {
-    "id": "1907468925998728641_lid",
+    "id": "1961013433146125425_lid",
     "formattedAddress": "323 Patricia Rd, Georgetown, TX 78628",
     "addressLine1": "323 Patricia Rd",
-    "price": 2089999,
+    "price": 2199999,
     "bedrooms": 5,
     "bathrooms": 3,
-    "squareFootage": 4654,
-    "lotSize": 436906,
+    "squareFootage": null,
+    "lotSize": null,
     "propertyType": "single_family",
     "status": "Sold",
     "listingAgent": {
@@ -16,8 +16,8 @@
       "email": null,
       "website": null
     },
-    "primaryPhoto": "https://www.compass.com/m/71454693ab4d0e7133a63239e495ed2e9cf9490d7d8ee8e1b6ae4a2b5da28d9c/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/323-Patricia-Rd-Georgetown-TX-78628/1907468925998728641_lid/",
+    "primaryPhoto": "https://www.compass.com/m/e54aca9870b722f62d8473b07036d31ef02de62d_img_0_fb04c/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/323-Patricia-Rd-Georgetown-TX-78628/1961013433146125425_lid/",
     "sortOrder": 1,
     "featured": true
   },
@@ -1870,28 +1870,6 @@
     "featured": false
   },
   {
-    "id": "1039822592950941121_lid",
-    "formattedAddress": "301 Pheasant Cove, Hutto, TX 78634",
-    "addressLine1": "301 Pheasant Cove",
-    "price": 389000,
-    "bedrooms": 3,
-    "bathrooms": 3,
-    "squareFootage": 1848,
-    "lotSize": 8712,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/83114b54dbad9928898c990e2245ba8e4cfa8ef1_img_0_16efc/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/301-Pheasant-Cove-Hutto-TX-78634/1039822592950941121_lid/",
-    "sortOrder": 86,
-    "featured": false
-  },
-  {
     "id": "1360407367989050889_lid",
     "formattedAddress": "1115 Sussex Pl, Round Rock, TX 78665",
     "addressLine1": "1115 Sussex Pl",
@@ -1910,6 +1888,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/2ecc5bb916f3ed450f8c1f81bb658f9e12b50a1b_img_0_f80ef/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1115-Sussex-Pl-Round-Rock-TX-78665/1360407367989050889_lid/",
+    "sortOrder": 86,
+    "featured": false
+  },
+  {
+    "id": "1039822592950941121_lid",
+    "formattedAddress": "301 Pheasant Cove, Hutto, TX 78634",
+    "addressLine1": "301 Pheasant Cove",
+    "price": 389000,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "squareFootage": 1848,
+    "lotSize": 8712,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/83114b54dbad9928898c990e2245ba8e4cfa8ef1_img_0_16efc/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/301-Pheasant-Cove-Hutto-TX-78634/1039822592950941121_lid/",
     "sortOrder": 87,
     "featured": false
   },
@@ -2200,6 +2200,28 @@
     "featured": false
   },
   {
+    "id": "518118847289635857_lid",
+    "formattedAddress": "1107 Myrtle St, Austin, TX 78702",
+    "addressLine1": "1107 Myrtle St",
+    "price": 350000,
+    "bedrooms": 3,
+    "bathrooms": 1,
+    "squareFootage": 890,
+    "lotSize": 4791,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/5a9ba452b21f6400cc6fa6e57243df6ad5cdf2f6_img_0_79b8f/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/1107-Myrtle-St-Austin-TX-78702/518118847289635857_lid/",
+    "sortOrder": 101,
+    "featured": false
+  },
+  {
     "id": "2171815681597982033_lid",
     "formattedAddress": "1706 Hidden Springs Path, Round Rock, TX 78665",
     "addressLine1": "1706 Hidden Springs Path",
@@ -2218,7 +2240,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/2230b43dbe1005a5399a92f6995c0f311ed3dbc67fc41a27f6f65160681b2d87/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1706-Hidden-Springs-Path-Round-Rock-TX-78665/2171815681597982033_lid/",
-    "sortOrder": 101,
+    "sortOrder": 102,
     "featured": false
   },
   {
@@ -2240,28 +2262,6 @@
     },
     "primaryPhoto": "https://www.compass.com/m/3be64ed91c53ac61575bbbc65537d91e710ff9ac_img_0_d1971/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/406-N-Blue-Ridge-Pkwy-Cedar-Park-TX-78613/538280235459038313_lid/",
-    "sortOrder": 102,
-    "featured": false
-  },
-  {
-    "id": "518118847289635857_lid",
-    "formattedAddress": "1107 Myrtle St, Austin, TX 78702",
-    "addressLine1": "1107 Myrtle St",
-    "price": 350000,
-    "bedrooms": 3,
-    "bathrooms": 1,
-    "squareFootage": 890,
-    "lotSize": 4791,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/5a9ba452b21f6400cc6fa6e57243df6ad5cdf2f6_img_0_79b8f/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/1107-Myrtle-St-Austin-TX-78702/518118847289635857_lid/",
     "sortOrder": 103,
     "featured": false
   },
@@ -2772,28 +2772,6 @@
     "featured": false
   },
   {
-    "id": "46303413289423489_lid",
-    "formattedAddress": "1603 Main St, Cedar Park, TX 78613",
-    "addressLine1": "1603 Main St",
-    "price": 315000,
-    "bedrooms": 4,
-    "bathrooms": 2,
-    "squareFootage": 2325,
-    "lotSize": 7840,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/2a4bf1163755d116132515d9907c610fb9d975b1_img_0_2e311/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/1603-Main-St-Cedar-Park-TX-78613/46303413289423489_lid/",
-    "sortOrder": 127,
-    "featured": false
-  },
-  {
     "id": "779623196570584169_lid",
     "formattedAddress": "236 Easley Rd, Smithville, TX 78957",
     "addressLine1": "236 Easley Rd",
@@ -2812,6 +2790,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/3c65f5525eb6a42d403ca048bb728022878b3571_img_0_cce1d/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/236-Easley-Rd-Smithville-TX-78957/779623196570584169_lid/",
+    "sortOrder": 127,
+    "featured": false
+  },
+  {
+    "id": "46303413289423489_lid",
+    "formattedAddress": "1603 Main St, Cedar Park, TX 78613",
+    "addressLine1": "1603 Main St",
+    "price": 315000,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "squareFootage": 2325,
+    "lotSize": 7840,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/2a4bf1163755d116132515d9907c610fb9d975b1_img_0_2e311/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/1603-Main-St-Cedar-Park-TX-78613/46303413289423489_lid/",
     "sortOrder": 128,
     "featured": false
   },
@@ -2992,28 +2992,6 @@
     "featured": false
   },
   {
-    "id": "709314474808294129_lid",
-    "formattedAddress": "236 Easley Rd, Smithville, TX 78957",
-    "addressLine1": "236 Easley Rd",
-    "price": 285000,
-    "bedrooms": 4,
-    "bathrooms": 2,
-    "squareFootage": 2304,
-    "lotSize": 127630,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/94f5485db4219fbfaea30db4c4b3119d2e32d039_img_0_3b173/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/236-Easley-Rd-Smithville-TX-78957/709314474808294129_lid/",
-    "sortOrder": 137,
-    "featured": false
-  },
-  {
     "id": "1294222370932392137_lid",
     "formattedAddress": "536 White Steppe Way Unit 253, Georgetown, TX 78626",
     "addressLine1": "536 White Steppe Way Unit 253",
@@ -3032,6 +3010,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/1d8ae2ba15c24aa16cebd7cb2ebc317909d6279c898251eb4dcd0014ca270e8a/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/536-White-Steppe-Way-Unit-253-Georgetown-TX-78626/1294222370932392137_lid/",
+    "sortOrder": 137,
+    "featured": false
+  },
+  {
+    "id": "709314474808294129_lid",
+    "formattedAddress": "236 Easley Rd, Smithville, TX 78957",
+    "addressLine1": "236 Easley Rd",
+    "price": 285000,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "squareFootage": 2304,
+    "lotSize": 127630,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/94f5485db4219fbfaea30db4c4b3119d2e32d039_img_0_3b173/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/236-Easley-Rd-Smithville-TX-78957/709314474808294129_lid/",
     "sortOrder": 138,
     "featured": false
   },
@@ -3146,28 +3146,6 @@
     "featured": false
   },
   {
-    "id": "118893726398483393_lid",
-    "formattedAddress": "10502 Walnut Bend Dr, Austin, TX 78753",
-    "addressLine1": "10502 Walnut Bend Dr",
-    "price": 269900,
-    "bedrooms": 3,
-    "bathrooms": 2,
-    "squareFootage": 2261,
-    "lotSize": 13068,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/01f023879fcf821b63a96e64e2d90a8fc812548d_img_0_f8b48/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/10502-Walnut-Bend-Dr-Austin-TX-78753/118893726398483393_lid/",
-    "sortOrder": 144,
-    "featured": false
-  },
-  {
     "id": "25514425708535937_lid",
     "formattedAddress": "18605 Jana Patrice Dr, Pflugerville, TX 78660",
     "addressLine1": "18605 Jana Patrice Dr",
@@ -3186,6 +3164,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/8f6096077ca86953cd0f3f9f3e3501076af90b1f051bd4117257af1c233ce46f/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/18605-Jana-Patrice-Dr-Pflugerville-TX-78660/25514425708535937_lid/",
+    "sortOrder": 144,
+    "featured": false
+  },
+  {
+    "id": "118893726398483393_lid",
+    "formattedAddress": "10502 Walnut Bend Dr, Austin, TX 78753",
+    "addressLine1": "10502 Walnut Bend Dr",
+    "price": 269900,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "squareFootage": 2261,
+    "lotSize": 13068,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/01f023879fcf821b63a96e64e2d90a8fc812548d_img_0_f8b48/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/10502-Walnut-Bend-Dr-Austin-TX-78753/118893726398483393_lid/",
     "sortOrder": 145,
     "featured": false
   },
@@ -3278,28 +3278,6 @@
     "featured": false
   },
   {
-    "id": "1592780436159214065_lid",
-    "formattedAddress": "19008 Romano Dr, Elgin, TX 78621",
-    "addressLine1": "19008 Romano Dr",
-    "price": 255000,
-    "bedrooms": 3,
-    "bathrooms": 2,
-    "squareFootage": 1296,
-    "lotSize": 4791,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/c5b266ff908bd2a79d68b94d1c93db03ca77006e_img_0_931af/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/19008-Romano-Dr-Elgin-TX-78621/1592780436159214065_lid/",
-    "sortOrder": 150,
-    "featured": false
-  },
-  {
     "id": "1501543186695938473_lid",
     "formattedAddress": "Undisclosed, Address Jarrell, TX 76537",
     "addressLine1": "Undisclosed",
@@ -3318,6 +3296,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/5cedcd1515c2e9188835641c49dae8bdff98be1c_img_0_df390/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/Undisclosed-Address-Jarrell-TX-76537/1501543186695938473_lid/",
+    "sortOrder": 150,
+    "featured": false
+  },
+  {
+    "id": "1592780436159214065_lid",
+    "formattedAddress": "19008 Romano Dr, Elgin, TX 78621",
+    "addressLine1": "19008 Romano Dr",
+    "price": 255000,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "squareFootage": 1296,
+    "lotSize": 4791,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/c5b266ff908bd2a79d68b94d1c93db03ca77006e_img_0_931af/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/19008-Romano-Dr-Elgin-TX-78621/1592780436159214065_lid/",
     "sortOrder": 151,
     "featured": false
   },
@@ -3784,28 +3784,6 @@
     "featured": false
   },
   {
-    "id": "182999121362256465_lid",
-    "formattedAddress": "3008 Don Hill Ln, Taylor, TX 76574",
-    "addressLine1": "3008 Don Hill Ln",
-    "price": 179900,
-    "bedrooms": 3,
-    "bathrooms": 2,
-    "squareFootage": 1184,
-    "lotSize": 6098,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/ae8bc68b6b9d37688d33a8ec9883f8735d31e8f1_img_0_dd6e6/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/3008-Don-Hill-Ln-Taylor-TX-76574/182999121362256465_lid/",
-    "sortOrder": 173,
-    "featured": false
-  },
-  {
     "id": "168065317765919457_lid",
     "formattedAddress": "801 Dew Drop Ln, Leander, TX 78641",
     "addressLine1": "801 Dew Drop Ln",
@@ -3824,6 +3802,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/ca30bc5341e2493b8e934bd9f8d04a43dc78fefb_img_0_16e34/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/801-Dew-Drop-Ln-Leander-TX-78641/168065317765919457_lid/",
+    "sortOrder": 173,
+    "featured": false
+  },
+  {
+    "id": "182999121362256465_lid",
+    "formattedAddress": "3008 Don Hill Ln, Taylor, TX 76574",
+    "addressLine1": "3008 Don Hill Ln",
+    "price": 179900,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "squareFootage": 1184,
+    "lotSize": 6098,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/ae8bc68b6b9d37688d33a8ec9883f8735d31e8f1_img_0_dd6e6/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/3008-Don-Hill-Ln-Taylor-TX-76574/182999121362256465_lid/",
     "sortOrder": 174,
     "featured": false
   },
@@ -3894,28 +3894,6 @@
     "featured": false
   },
   {
-    "id": "625747284119951489_lid",
-    "formattedAddress": "901 County Road 100 Unit LOT 1, Georgetown, TX 78626",
-    "addressLine1": "901 County Road 100 Unit LOT 1",
-    "price": 164599,
-    "bedrooms": null,
-    "bathrooms": null,
-    "squareFootage": null,
-    "lotSize": 223898,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/46f97b278183677d865ea946cd7d39ae7db3cbfaf76e944185fb742403ee906a/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/901-County-Road-100-Unit-LOT-1-Georgetown-TX-78626/625747284119951489_lid/",
-    "sortOrder": 178,
-    "featured": false
-  },
-  {
     "id": "625748236722354681_lid",
     "formattedAddress": "901 County Road 100 Unit LOT 1, Georgetown, TX 78626",
     "addressLine1": "901 County Road 100 Unit LOT 1",
@@ -3934,7 +3912,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/46f97b278183677d865ea946cd7d39ae7db3cbfaf76e944185fb742403ee906a/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/901-County-Road-100-Unit-LOT-1-Georgetown-TX-78626/625748236722354681_lid/",
-    "sortOrder": 179,
+    "sortOrder": 178,
     "featured": false
   },
   {
@@ -3956,7 +3934,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/311d518d4d34ca9ab74a5a5ac1eaa57d32dd0793_img_0_b54d6/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/Undisclosed-Address-Killeen-TX-76542/964477126965348961_lid/",
-    "sortOrder": 180,
+    "sortOrder": 179,
     "featured": false
   },
   {
@@ -3978,7 +3956,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/abf4485c0d8c1a8c8eaa294ff361b32d04c80bfe_img_0_ca559/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/206-S-Donohoe-St-Granger-TX-76530/1712509649138046689_lid/",
-    "sortOrder": 181,
+    "sortOrder": 180,
     "featured": false
   },
   {
@@ -4000,7 +3978,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/bca0c73eefb0a2b423827c9143d437bcc9f3e462_img_0_42718/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/100-Live-Oak-Dr-Bertram-TX-78605/23730587562979473_lid/",
-    "sortOrder": 182,
+    "sortOrder": 181,
     "featured": false
   },
   {
@@ -4022,7 +4000,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/91fc1c9ce78cfc4d7515987617aad1d00c7e6e22_img_0_a4bac/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/615-Farm-To-Market-1466-Coupland-TX-78615/608674737469852409_lid/",
-    "sortOrder": 183,
+    "sortOrder": 182,
     "featured": false
   },
   {
@@ -4044,7 +4022,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/92c04fa8e8c0b2d3f3f4ad9b1286182c738560c2_img_0_4c796/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/121-Jackson-St-Elgin-TX-78621/505027443967794849_lid/",
-    "sortOrder": 184,
+    "sortOrder": 183,
     "featured": false
   },
   {
@@ -4066,7 +4044,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/7ae8d5cb072c3c555e0b0887bdd9155684a2af1a_img_0_4317f/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/3809-Cr-384-Bartlett-Tx-76511-Bartlett-TX-76511/633325159757026377_lid/",
-    "sortOrder": 185,
+    "sortOrder": 184,
     "featured": false
   },
   {
@@ -4088,7 +4066,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/e318dbb69f7515726d497a81125fbfa38c4ad13d_img_0_97cc2/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1032-Private-Road-1339-Giddings-TX-78942/1179943602164144121_lid/",
-    "sortOrder": 186,
+    "sortOrder": 185,
     "featured": false
   },
   {
@@ -4110,7 +4088,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/5d77a06cf1198d79ebcbe489a944bcd5d7e719ba_img_0_5c2da/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1412-Opal-Rd-Killeen-TX-76543/452058532737736417_lid/",
-    "sortOrder": 187,
+    "sortOrder": 186,
     "featured": false
   },
   {
@@ -4132,7 +4110,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/82c3b3219b3e31d23eeb5afa44f01b4c51c50440_img_0_ae060/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/Lot-10-Sunview-Dr-Bertram-TX-78605/749488028065656225_lid/",
-    "sortOrder": 188,
+    "sortOrder": 187,
     "featured": false
   },
   {
@@ -4154,7 +4132,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/ac163022415210e5e71f343810df35b5c9b7f1dc89520515948ba8a743947496/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/Lot-46-Daniel-Dr-Bertram-TX-78605/662631933756786321_lid/",
-    "sortOrder": 189,
+    "sortOrder": 188,
     "featured": false
   }
 ]
