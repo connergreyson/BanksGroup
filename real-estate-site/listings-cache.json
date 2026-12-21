@@ -66,14 +66,14 @@
     "featured": false
   },
   {
-    "id": "1907468925998728641_lid",
-    "formattedAddress": "323 Patricia Rd, Georgetown, TX 78628",
-    "addressLine1": "323 Patricia Rd",
-    "price": 2089999,
-    "bedrooms": 5,
+    "id": "2264045397908527537_lid",
+    "formattedAddress": "2225 Rocoso Trl, Leander, TX 78641",
+    "addressLine1": "2225 Rocoso Trl",
+    "price": 335000,
+    "bedrooms": 4,
     "bathrooms": 3,
-    "squareFootage": 4654,
-    "lotSize": 436906,
+    "squareFootage": 2152,
+    "lotSize": null,
     "propertyType": "single_family",
     "status": "For Sale",
     "listingAgent": {
@@ -82,20 +82,20 @@
       "email": null,
       "website": null
     },
-    "primaryPhoto": "https://www.compass.com/m/71454693ab4d0e7133a63239e495ed2e9cf9490d7d8ee8e1b6ae4a2b5da28d9c/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/323-Patricia-Rd-Georgetown-TX-78628/1907468925998728641_lid/",
+    "primaryPhoto": "https://www.compass.com/m/0/33c1223b-e894-4aca-a8e6-3bc349a1e9ee/origin.webp",
+    "realtorUrl": "https://www.compass.com/homedetails/2225-Rocoso-Trl-Leander-TX-78641/2264045397908527537_lid/",
     "sortOrder": 4,
     "featured": false
   },
   {
-    "id": "1720522397722097529_lid",
-    "formattedAddress": "1900 Walsh Dr, Round Rock, TX 78681",
-    "addressLine1": "1900 Walsh Dr",
-    "price": 1795000,
-    "bedrooms": 5,
-    "bathrooms": 4,
-    "squareFootage": 4949,
-    "lotSize": 74923,
+    "id": "1FL9YD_pid",
+    "formattedAddress": "2225 Rocoso Trl, Leander, TX 78641",
+    "addressLine1": "2225 Rocoso Trl",
+    "price": 335000,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "squareFootage": 2152,
+    "lotSize": 6534,
     "propertyType": "single_family",
     "status": "For Sale",
     "listingAgent": {
@@ -104,8 +104,8 @@
       "email": null,
       "website": null
     },
-    "primaryPhoto": "https://www.compass.com/m/78a4b64ecca51c7ee2527e26c040339f5e461d22_img_0_720b3/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/1900-Walsh-Dr-Round-Rock-TX-78681/1720522397722097529_lid/",
+    "primaryPhoto": "https://www.compass.com/m/3772571d2cd9f5051dc2dfba4fe5ca0fe5747d88f5127bb18debe8fca14f47b8/origin.webp",
+    "realtorUrl": "https://www.compass.com/homedetails/2225-Rocoso-Trl-Leander-TX-78641/1FL9YD_pid/",
     "sortOrder": 5,
     "featured": false
   }
