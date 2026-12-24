@@ -902,28 +902,6 @@
     "featured": false
   },
   {
-    "id": "766046637486274153_lid",
-    "formattedAddress": "3742 Hermann St, Round Rock, TX 78681",
-    "addressLine1": "3742 Hermann St",
-    "price": 525000,
-    "bedrooms": 4,
-    "bathrooms": 4,
-    "squareFootage": 2620,
-    "lotSize": 7405,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/550db7971b4a2da27e9d6e1cadca372f7d36a7a8_img_0_65daf/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/3742-Hermann-St-Round-Rock-TX-78681/766046637486274153_lid/",
-    "sortOrder": 42,
-    "featured": false
-  },
-  {
     "id": "1866146411904756649_lid",
     "formattedAddress": "531 Dennis Dr, Round Rock, TX 78664",
     "addressLine1": "531 Dennis Dr",
@@ -942,6 +920,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/1dada8d252e074cfae4f8b7cd703fbed906bf449_img_0_ca091/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/531-Dennis-Dr-Round-Rock-TX-78664/1866146411904756649_lid/",
+    "sortOrder": 42,
+    "featured": false
+  },
+  {
+    "id": "766046637486274153_lid",
+    "formattedAddress": "3742 Hermann St, Round Rock, TX 78681",
+    "addressLine1": "3742 Hermann St",
+    "price": 525000,
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "squareFootage": 2620,
+    "lotSize": 7405,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/550db7971b4a2da27e9d6e1cadca372f7d36a7a8_img_0_65daf/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/3742-Hermann-St-Round-Rock-TX-78681/766046637486274153_lid/",
     "sortOrder": 43,
     "featured": false
   },
@@ -1408,28 +1408,6 @@
     "featured": false
   },
   {
-    "id": "25514437922269537_lid",
-    "formattedAddress": "107 Goose Island Dr, Georgetown, TX 78633",
-    "addressLine1": "107 Goose Island Dr",
-    "price": 450000,
-    "bedrooms": 4,
-    "bathrooms": 2,
-    "squareFootage": 2598,
-    "lotSize": 8712,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/eac1c19e07c5c8ba82f19c0a391dddf5455d40a72e9ae611fbd946d3d22c4a8e/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/107-Goose-Island-Dr-Georgetown-TX-78633/25514437922269537_lid/",
-    "sortOrder": 65,
-    "featured": false
-  },
-  {
     "id": "2105235659952977033_lid",
     "formattedAddress": "1902 Walsh Dr, Round Rock, TX 78681",
     "addressLine1": "1902 Walsh Dr",
@@ -1448,6 +1426,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/f1640398e3be3924a2db82078aedc9cba294f5360b884baab0ea7c39f255487c/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1902-Walsh-Dr-Round-Rock-TX-78681/2105235659952977033_lid/",
+    "sortOrder": 65,
+    "featured": false
+  },
+  {
+    "id": "25514437922269537_lid",
+    "formattedAddress": "107 Goose Island Dr, Georgetown, TX 78633",
+    "addressLine1": "107 Goose Island Dr",
+    "price": 450000,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "squareFootage": 2598,
+    "lotSize": 8712,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/eac1c19e07c5c8ba82f19c0a391dddf5455d40a72e9ae611fbd946d3d22c4a8e/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/107-Goose-Island-Dr-Georgetown-TX-78633/25514437922269537_lid/",
     "sortOrder": 66,
     "featured": false
   },
@@ -1914,28 +1914,6 @@
     "featured": false
   },
   {
-    "id": "1039822592950941121_lid",
-    "formattedAddress": "301 Pheasant Cove, Hutto, TX 78634",
-    "addressLine1": "301 Pheasant Cove",
-    "price": 389000,
-    "bedrooms": 3,
-    "bathrooms": 3,
-    "squareFootage": 1848,
-    "lotSize": 8712,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/83114b54dbad9928898c990e2245ba8e4cfa8ef1_img_0_16efc/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/301-Pheasant-Cove-Hutto-TX-78634/1039822592950941121_lid/",
-    "sortOrder": 88,
-    "featured": false
-  },
-  {
     "id": "1360407367989050889_lid",
     "formattedAddress": "1115 Sussex Pl, Round Rock, TX 78665",
     "addressLine1": "1115 Sussex Pl",
@@ -1954,6 +1932,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/2ecc5bb916f3ed450f8c1f81bb658f9e12b50a1b_img_0_f80ef/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1115-Sussex-Pl-Round-Rock-TX-78665/1360407367989050889_lid/",
+    "sortOrder": 88,
+    "featured": false
+  },
+  {
+    "id": "1039822592950941121_lid",
+    "formattedAddress": "301 Pheasant Cove, Hutto, TX 78634",
+    "addressLine1": "301 Pheasant Cove",
+    "price": 389000,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "squareFootage": 1848,
+    "lotSize": 8712,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/83114b54dbad9928898c990e2245ba8e4cfa8ef1_img_0_16efc/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/301-Pheasant-Cove-Hutto-TX-78634/1039822592950941121_lid/",
     "sortOrder": 89,
     "featured": false
   },
@@ -2244,28 +2244,6 @@
     "featured": false
   },
   {
-    "id": "538280235459038313_lid",
-    "formattedAddress": "406 N Blue Ridge Pkwy, Cedar Park, TX 78613",
-    "addressLine1": "406 N Blue Ridge Pkwy",
-    "price": 350000,
-    "bedrooms": 3,
-    "bathrooms": 2,
-    "squareFootage": 1967,
-    "lotSize": 8712,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/3be64ed91c53ac61575bbbc65537d91e710ff9ac_img_0_d1971/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/406-N-Blue-Ridge-Pkwy-Cedar-Park-TX-78613/538280235459038313_lid/",
-    "sortOrder": 103,
-    "featured": false
-  },
-  {
     "id": "401578413702460353_lid",
     "formattedAddress": "1904 Jerry Ln, Cedar Park, TX 78613",
     "addressLine1": "1904 Jerry Ln",
@@ -2284,6 +2262,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/fd50c76ad4abcb8995b034f949f90a2fa57a93c4_img_0_5d8ba/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1904-Jerry-Ln-Cedar-Park-TX-78613/401578413702460353_lid/",
+    "sortOrder": 103,
+    "featured": false
+  },
+  {
+    "id": "538280235459038313_lid",
+    "formattedAddress": "406 N Blue Ridge Pkwy, Cedar Park, TX 78613",
+    "addressLine1": "406 N Blue Ridge Pkwy",
+    "price": 350000,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "squareFootage": 1967,
+    "lotSize": 8712,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/3be64ed91c53ac61575bbbc65537d91e710ff9ac_img_0_d1971/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/406-N-Blue-Ridge-Pkwy-Cedar-Park-TX-78613/538280235459038313_lid/",
     "sortOrder": 104,
     "featured": false
   },
@@ -2860,28 +2860,6 @@
     "featured": false
   },
   {
-    "id": "1094365858051423049_lid",
-    "formattedAddress": "233 Moonstone Dr, Jarrell, TX 76537",
-    "addressLine1": "233 Moonstone Dr",
-    "price": 315000,
-    "bedrooms": 3,
-    "bathrooms": 2,
-    "squareFootage": 1203,
-    "lotSize": 5662,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/e4906d87d4111e0e6b5d034e2fb09cc90c2439177d737fa47c07d24a7f83b129/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/233-Moonstone-Dr-Jarrell-TX-76537/1094365858051423049_lid/",
-    "sortOrder": 131,
-    "featured": false
-  },
-  {
     "id": "46303413289423489_lid",
     "formattedAddress": "1603 Main St, Cedar Park, TX 78613",
     "addressLine1": "1603 Main St",
@@ -2900,6 +2878,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/2a4bf1163755d116132515d9907c610fb9d975b1_img_0_2e311/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1603-Main-St-Cedar-Park-TX-78613/46303413289423489_lid/",
+    "sortOrder": 131,
+    "featured": false
+  },
+  {
+    "id": "1094365858051423049_lid",
+    "formattedAddress": "233 Moonstone Dr, Jarrell, TX 76537",
+    "addressLine1": "233 Moonstone Dr",
+    "price": 315000,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "squareFootage": 1203,
+    "lotSize": 5662,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/e4906d87d4111e0e6b5d034e2fb09cc90c2439177d737fa47c07d24a7f83b129/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/233-Moonstone-Dr-Jarrell-TX-76537/1094365858051423049_lid/",
     "sortOrder": 132,
     "featured": false
   },
@@ -3168,28 +3168,6 @@
     "featured": false
   },
   {
-    "id": "29636564309074129_lid",
-    "formattedAddress": "15206 Hebbe Ln, Pflugerville, TX 78660",
-    "addressLine1": "15206 Hebbe Ln",
-    "price": 275000,
-    "bedrooms": 3,
-    "bathrooms": 2,
-    "squareFootage": 1704,
-    "lotSize": 30927,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/fabb2cb03bb4da349d1ef39c6cc97b4169a72a1f_img_0_a8ce0/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/15206-Hebbe-Ln-Pflugerville-TX-78660/29636564309074129_lid/",
-    "sortOrder": 145,
-    "featured": false
-  },
-  {
     "id": "23760857536178593_lid",
     "formattedAddress": "1700 Horseshoe Cir, Round Rock, TX 78681",
     "addressLine1": "1700 Horseshoe Cir",
@@ -3208,6 +3186,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/e4d6e6557fb081e10a3bf860f78baf6a7fc62758_img_0_f114b/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/1700-Horseshoe-Cir-Round-Rock-TX-78681/23760857536178593_lid/",
+    "sortOrder": 145,
+    "featured": false
+  },
+  {
+    "id": "29636564309074129_lid",
+    "formattedAddress": "15206 Hebbe Ln, Pflugerville, TX 78660",
+    "addressLine1": "15206 Hebbe Ln",
+    "price": 275000,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "squareFootage": 1704,
+    "lotSize": 30927,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/fabb2cb03bb4da349d1ef39c6cc97b4169a72a1f_img_0_a8ce0/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/15206-Hebbe-Ln-Pflugerville-TX-78660/29636564309074129_lid/",
     "sortOrder": 146,
     "featured": false
   },
@@ -3564,28 +3564,6 @@
     "featured": false
   },
   {
-    "id": "25525813948550737_lid",
-    "formattedAddress": "2021 Bluebonnet Ln Unit 109, Austin, TX 78704",
-    "addressLine1": "2021 Bluebonnet Ln Unit 109",
-    "price": 225000,
-    "bedrooms": 2,
-    "bathrooms": 1,
-    "squareFootage": 909,
-    "lotSize": null,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/18bfee6e553bd9a31135bc34a0e6483488b571ec_img_0_f595b/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/2021-Bluebonnet-Ln-Unit-109-Austin-TX-78704/25525813948550737_lid/",
-    "sortOrder": 163,
-    "featured": false
-  },
-  {
     "id": "106542705420579921_lid",
     "formattedAddress": "5460 Farm To Market Road 973, Taylor, TX 76574",
     "addressLine1": "5460 Farm To Market Road 973",
@@ -3604,6 +3582,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/8231813df5dc656670a21880cf6cbb39af7f16ad_img_0_0806c/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/5460-Farm-To-Market-Road-973-Taylor-TX-76574/106542705420579921_lid/",
+    "sortOrder": 163,
+    "featured": false
+  },
+  {
+    "id": "25525813948550737_lid",
+    "formattedAddress": "2021 Bluebonnet Ln Unit 109, Austin, TX 78704",
+    "addressLine1": "2021 Bluebonnet Ln Unit 109",
+    "price": 225000,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "squareFootage": 909,
+    "lotSize": null,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/18bfee6e553bd9a31135bc34a0e6483488b571ec_img_0_f595b/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/2021-Bluebonnet-Ln-Unit-109-Austin-TX-78704/25525813948550737_lid/",
     "sortOrder": 164,
     "featured": false
   },
@@ -3960,28 +3960,6 @@
     "featured": false
   },
   {
-    "id": "625748236722354681_lid",
-    "formattedAddress": "901 County Road 100 Unit LOT 1, Georgetown, TX 78626",
-    "addressLine1": "901 County Road 100 Unit LOT 1",
-    "price": 164599,
-    "bedrooms": null,
-    "bathrooms": null,
-    "squareFootage": null,
-    "lotSize": 223898,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/46f97b278183677d865ea946cd7d39ae7db3cbfaf76e944185fb742403ee906a/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/901-County-Road-100-Unit-LOT-1-Georgetown-TX-78626/625748236722354681_lid/",
-    "sortOrder": 181,
-    "featured": false
-  },
-  {
     "id": "625747284119951489_lid",
     "formattedAddress": "901 County Road 100 Unit LOT 1, Georgetown, TX 78626",
     "addressLine1": "901 County Road 100 Unit LOT 1",
@@ -4000,6 +3978,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/46f97b278183677d865ea946cd7d39ae7db3cbfaf76e944185fb742403ee906a/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/901-County-Road-100-Unit-LOT-1-Georgetown-TX-78626/625747284119951489_lid/",
+    "sortOrder": 181,
+    "featured": false
+  },
+  {
+    "id": "625748236722354681_lid",
+    "formattedAddress": "901 County Road 100 Unit LOT 1, Georgetown, TX 78626",
+    "addressLine1": "901 County Road 100 Unit LOT 1",
+    "price": 164599,
+    "bedrooms": null,
+    "bathrooms": null,
+    "squareFootage": null,
+    "lotSize": 223898,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/46f97b278183677d865ea946cd7d39ae7db3cbfaf76e944185fb742403ee906a/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/901-County-Road-100-Unit-LOT-1-Georgetown-TX-78626/625748236722354681_lid/",
     "sortOrder": 182,
     "featured": false
   },
