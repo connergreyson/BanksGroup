@@ -1034,6 +1034,28 @@
     "featured": false
   },
   {
+    "id": "2186388623250410201_lid",
+    "formattedAddress": "216 Mystic Cyn Ln, Georgetown, TX 78628",
+    "addressLine1": "216 Mystic Cyn Ln",
+    "price": 499995,
+    "bedrooms": 5,
+    "bathrooms": 3,
+    "squareFootage": null,
+    "lotSize": null,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/f97085f8b6ab63618da81031b204b7f8cb2bb8c485520d884991f721acf376fc/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/216-Mystic-Cyn-Ln-Georgetown-TX-78628/2186388623250410201_lid/",
+    "sortOrder": 48,
+    "featured": false
+  },
+  {
     "id": "627404730813140905_lid",
     "formattedAddress": "4303 Banister Ln Unit, A Austin, TX 78745",
     "addressLine1": "4303 Banister Ln Unit",
@@ -1052,7 +1074,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/e44365eeda344d4baa3a33b6898caa6f406697a5_img_0_e22e0/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/4303-Banister-Ln-Unit-A-Austin-TX-78745/627404730813140905_lid/",
-    "sortOrder": 48,
+    "sortOrder": 49,
     "featured": false
   },
   {
@@ -1074,7 +1096,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/8cf628975027ca99617877d0ed27885b898bfc59_img_0_035c3/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/2474-Santa-Barbara-Loop-Round-Rock-TX-78665/1850820535382562449_lid/",
-    "sortOrder": 49,
+    "sortOrder": 50,
     "featured": false
   },
   {
@@ -1096,7 +1118,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/c7b38ffe775302589596dfacd966140ed395398e6143f927411bb013b2b09bef/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/201-W-Walter-Ave-Pflugerville-TX-78660/827504111334022601_lid/",
-    "sortOrder": 50,
+    "sortOrder": 51,
     "featured": false
   },
   {
@@ -1118,7 +1140,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/e8fc1b9d1cec36109d37ef868920f199ad793757_img_0_a4a12/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/112-Rangel-Dr-Liberty-Hill-TX-78642/841211505315522553_lid/",
-    "sortOrder": 51,
+    "sortOrder": 52,
     "featured": false
   },
   {
@@ -1140,7 +1162,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/935e1d6ab03adf7292115c3f8456dc2c78637569_img_0_b8950/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/6404-Woodhue-Dr-Austin-TX-78745/1527174636653861417_lid/",
-    "sortOrder": 52,
+    "sortOrder": 53,
     "featured": false
   },
   {
@@ -1162,7 +1184,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/a4280e62db4c74ddbbb4f7b5d0192f64e58f5d7b_img_0_fe448/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/6211-Mesa-Grande-Dr-Austin-TX-78749/23751052989899937_lid/",
-    "sortOrder": 53,
+    "sortOrder": 54,
     "featured": false
   },
   {
@@ -1184,7 +1206,7 @@
     },
     "primaryPhoto": null,
     "realtorUrl": "https://www.compass.com/homedetails/5405-Anaheim-Ave-Pflugerville-TX-78660/1727961732152524313_lid/",
-    "sortOrder": 54,
+    "sortOrder": 55,
     "featured": false
   },
   {
@@ -1206,7 +1228,7 @@
     },
     "primaryPhoto": "https://www.compass.com/m/0a3193ac1d18aaf784f521a4419e667cfeb22f6a_img_0_df4a1/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/12603-Langhoff-Cove-Austin-TX-78729/731185923482404145_lid/",
-    "sortOrder": 55,
+    "sortOrder": 56,
     "featured": false
   },
   {
@@ -1228,28 +1250,6 @@
     },
     "primaryPhoto": "https://www.compass.com/m/0b148f0a439265659d0bdda190bba4d30cddd87c_img_0_6eeb0/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/2428-Cattle-Baron-Trl-Leander-TX-78641/1948100667657042801_lid/",
-    "sortOrder": 56,
-    "featured": false
-  },
-  {
-    "id": "2159677945407011017_lid",
-    "formattedAddress": "216 Mystic Cyn Ln, Georgetown, TX 78628",
-    "addressLine1": "216 Mystic Cyn Ln",
-    "price": 474500,
-    "bedrooms": 5,
-    "bathrooms": 3,
-    "squareFootage": 3063,
-    "lotSize": 7840,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/4c3da871f67c130d116f1f36e0df7259422642826e17d796ecefb9e4a0dc83ae/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/216-Mystic-Cyn-Ln-Georgetown-TX-78628/2159677945407011017_lid/",
     "sortOrder": 57,
     "featured": false
   },
@@ -1914,28 +1914,6 @@
     "featured": false
   },
   {
-    "id": "1360407367989050889_lid",
-    "formattedAddress": "1115 Sussex Pl, Round Rock, TX 78665",
-    "addressLine1": "1115 Sussex Pl",
-    "price": 389000,
-    "bedrooms": 3,
-    "bathrooms": 2,
-    "squareFootage": 1742,
-    "lotSize": 8712,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/2ecc5bb916f3ed450f8c1f81bb658f9e12b50a1b_img_0_f80ef/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/1115-Sussex-Pl-Round-Rock-TX-78665/1360407367989050889_lid/",
-    "sortOrder": 88,
-    "featured": false
-  },
-  {
     "id": "1039822592950941121_lid",
     "formattedAddress": "301 Pheasant Cove, Hutto, TX 78634",
     "addressLine1": "301 Pheasant Cove",
@@ -1954,6 +1932,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/83114b54dbad9928898c990e2245ba8e4cfa8ef1_img_0_16efc/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/301-Pheasant-Cove-Hutto-TX-78634/1039822592950941121_lid/",
+    "sortOrder": 88,
+    "featured": false
+  },
+  {
+    "id": "1360407367989050889_lid",
+    "formattedAddress": "1115 Sussex Pl, Round Rock, TX 78665",
+    "addressLine1": "1115 Sussex Pl",
+    "price": 389000,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "squareFootage": 1742,
+    "lotSize": 8712,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/2ecc5bb916f3ed450f8c1f81bb658f9e12b50a1b_img_0_f80ef/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/1115-Sussex-Pl-Round-Rock-TX-78665/1360407367989050889_lid/",
     "sortOrder": 89,
     "featured": false
   },
@@ -2156,28 +2156,6 @@
     "featured": false
   },
   {
-    "id": "2018342908631655369_lid",
-    "formattedAddress": "529 Peace Dr, Liberty Hill, TX 78642",
-    "addressLine1": "529 Peace Dr",
-    "price": 365000,
-    "bedrooms": 4,
-    "bathrooms": 3,
-    "squareFootage": null,
-    "lotSize": null,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/33fb10be4e3233dee78636f64892d1a3d71b64d151d5bbd6bf37c4bec839de75/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/529-Peace-Dr-Liberty-Hill-TX-78642/2018342908631655369_lid/",
-    "sortOrder": 99,
-    "featured": false
-  },
-  {
     "id": "58662041124094225_lid",
     "formattedAddress": "320 Bartlett Peak Dr, Georgetown, TX 78633",
     "addressLine1": "320 Bartlett Peak Dr",
@@ -2196,6 +2174,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/fd1377593858ba6a8c643fa68dbcaa0cd9c75d57_img_0_f1ec3/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/320-Bartlett-Peak-Dr-Georgetown-TX-78633/58662041124094225_lid/",
+    "sortOrder": 99,
+    "featured": false
+  },
+  {
+    "id": "2018342908631655369_lid",
+    "formattedAddress": "529 Peace Dr, Liberty Hill, TX 78642",
+    "addressLine1": "529 Peace Dr",
+    "price": 365000,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "squareFootage": null,
+    "lotSize": null,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/33fb10be4e3233dee78636f64892d1a3d71b64d151d5bbd6bf37c4bec839de75/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/529-Peace-Dr-Liberty-Hill-TX-78642/2018342908631655369_lid/",
     "sortOrder": 100,
     "featured": false
   },
@@ -3564,28 +3564,6 @@
     "featured": false
   },
   {
-    "id": "106542705420579921_lid",
-    "formattedAddress": "5460 Farm To Market Road 973, Taylor, TX 76574",
-    "addressLine1": "5460 Farm To Market Road 973",
-    "price": 225000,
-    "bedrooms": 3,
-    "bathrooms": 2,
-    "squareFootage": 1336,
-    "lotSize": 21780,
-    "propertyType": "single_family",
-    "status": "Sold",
-    "listingAgent": {
-      "name": null,
-      "phone": null,
-      "email": null,
-      "website": null
-    },
-    "primaryPhoto": "https://www.compass.com/m/8231813df5dc656670a21880cf6cbb39af7f16ad_img_0_0806c/origin.jpg",
-    "realtorUrl": "https://www.compass.com/homedetails/5460-Farm-To-Market-Road-973-Taylor-TX-76574/106542705420579921_lid/",
-    "sortOrder": 163,
-    "featured": false
-  },
-  {
     "id": "25525813948550737_lid",
     "formattedAddress": "2021 Bluebonnet Ln Unit 109, Austin, TX 78704",
     "addressLine1": "2021 Bluebonnet Ln Unit 109",
@@ -3604,6 +3582,28 @@
     },
     "primaryPhoto": "https://www.compass.com/m/18bfee6e553bd9a31135bc34a0e6483488b571ec_img_0_f595b/origin.jpg",
     "realtorUrl": "https://www.compass.com/homedetails/2021-Bluebonnet-Ln-Unit-109-Austin-TX-78704/25525813948550737_lid/",
+    "sortOrder": 163,
+    "featured": false
+  },
+  {
+    "id": "106542705420579921_lid",
+    "formattedAddress": "5460 Farm To Market Road 973, Taylor, TX 76574",
+    "addressLine1": "5460 Farm To Market Road 973",
+    "price": 225000,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "squareFootage": 1336,
+    "lotSize": 21780,
+    "propertyType": "single_family",
+    "status": "Sold",
+    "listingAgent": {
+      "name": null,
+      "phone": null,
+      "email": null,
+      "website": null
+    },
+    "primaryPhoto": "https://www.compass.com/m/8231813df5dc656670a21880cf6cbb39af7f16ad_img_0_0806c/origin.jpg",
+    "realtorUrl": "https://www.compass.com/homedetails/5460-Farm-To-Market-Road-973-Taylor-TX-76574/106542705420579921_lid/",
     "sortOrder": 164,
     "featured": false
   },
